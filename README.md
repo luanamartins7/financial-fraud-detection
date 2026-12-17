@@ -1,1 +1,1 @@
-# finantial-fraud-detection
+# financial-fraud-detection
